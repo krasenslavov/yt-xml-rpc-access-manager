@@ -1,0 +1,414 @@
+/**
+ * YT XML-RPC Access Manager Admin Styles
+ *
+ * @package YT_XML_RPC_Access_Manager
+ * @version 1.0.0
+ */
+
+/* ===========================
+   Main Container
+   =========================== */
+.xram-settings-wrap {
+    margin: 20px 0;
+    max-width: 1200px;
+}
+
+.xram-settings-wrap h1 {
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 0 0 20px;
+    padding: 9px 0 4px;
+}
+
+/* ===========================
+   Tab Navigation
+   =========================== */
+.xram-tabs {
+    border-bottom: 1px solid #ccd0d4;
+    margin: 20px 0;
+}
+
+.xram-tab-button {
+    background: transparent;
+    border: 1px solid transparent;
+    border-bottom: none;
+    color: #646970;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0 4px -1px 0;
+    padding: 8px 14px;
+    position: relative;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.xram-tab-button:hover {
+    color: #135e96;
+}
+
+.xram-tab-button.active {
+    background: #fff;
+    border-bottom-color: #fff;
+    border-color: #ccd0d4;
+    color: #1d2327;
+    font-weight: 600;
+}
+
+/* ===========================
+   Tab Content
+   =========================== */
+.xram-tab-content {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    display: none;
+    margin-top: -1px;
+    padding: 20px;
+}
+
+.xram-tab-content.active {
+    display: block;
+}
+
+/* ===========================
+   Settings Form Sections
+   =========================== */
+.xram-tab-content h2 {
+    color: #1d2327;
+    font-size: 1.3em;
+    font-weight: 600;
+    margin: 1em 0 0.5em;
+}
+
+.xram-tab-content h2:first-child {
+    margin-top: 0;
+}
+
+.xram-tab-content .form-table {
+    background: transparent;
+}
+
+.xram-tab-content .form-table th {
+    font-weight: 600;
+    padding: 20px 10px 20px 0;
+    vertical-align: top;
+}
+
+.xram-tab-content .form-table td {
+    line-height: 1.6;
+    padding: 15px 10px;
+}
+
+.xram-tab-content fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.xram-tab-content fieldset label {
+    cursor: pointer;
+    display: inline-block;
+    margin: 0 0 8px;
+}
+
+.xram-tab-content fieldset label:hover {
+    color: #135e96;
+}
+
+.xram-tab-content input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.xram-tab-content .description {
+    color: #646970;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* ===========================
+   Logs Tab
+   =========================== */
+.xram-logs-header {
+    align-items: center;
+    border-bottom: 1px solid #dcdcde;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+
+.xram-logs-header h2 {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin: 0;
+}
+
+.xram-logs-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.xram-logs-actions .button {
+    font-size: 13px;
+}
+
+/* ===========================
+   Logs Table
+   =========================== */
+.xram-logs-table {
+    background: #fff;
+    margin-top: 20px;
+}
+
+.xram-logs-table thead th {
+    background: #f6f7f7;
+    border-bottom: 1px solid #c3c4c7;
+    font-weight: 600;
+    padding: 12px;
+}
+
+.xram-logs-table tbody td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.xram-logs-table tbody tr:hover {
+    background: #f6f7f7;
+}
+
+.xram-logs-table code {
+    background: #f0f0f1;
+    border-radius: 3px;
+    color: #2271b1;
+    font-size: 12px;
+    padding: 3px 6px;
+}
+
+.xram-no-logs {
+    background: #f6f7f7;
+    border-radius: 4px;
+    color: #646970;
+    font-size: 14px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* ===========================
+   Badges
+   =========================== */
+.xram-badge {
+    border-radius: 3px;
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    text-transform: uppercase;
+}
+
+.xram-badge-xml-rpc {
+    background: #fcf3cf;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+}
+
+.xram-badge-rest {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.xram-badge-rest.api {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+/* ===========================
+   Buttons
+   =========================== */
+.xram-settings-wrap .button {
+    border-radius: 3px;
+    transition: all 0.2s ease;
+}
+
+.xram-settings-wrap .button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    box-shadow: none;
+    color: #fff;
+    text-shadow: none;
+}
+
+.xram-settings-wrap .button-primary:hover,
+.xram-settings-wrap .button-primary:focus {
+    background: #135e96;
+    border-color: #135e96;
+}
+
+.xram-settings-wrap .button-link-delete {
+    color: #b32d2e;
+}
+
+.xram-settings-wrap .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* ===========================
+   Loading States
+   =========================== */
+.xram-loading {
+    opacity: 0.6;
+    pointer-events: none;
+    position: relative;
+}
+
+.xram-loading::after {
+    animation: xram-spin 1s linear infinite;
+    border: 2px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 2px solid #2271b1;
+    content: '';
+    height: 20px;
+    left: 50%;
+    margin: -10px 0 0 -10px;
+    position: absolute;
+    top: 50%;
+    width: 20px;
+}
+
+@keyframes xram-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===========================
+   Notices
+   =========================== */
+.xram-notice {
+    background: #fff;
+    border-left: 4px solid;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    margin: 15px 0;
+    padding: 12px;
+}
+
+.xram-notice.success {
+    background: #f0f6fc;
+    border-left-color: #00a32a;
+}
+
+.xram-notice.error {
+    background: #fcf0f1;
+    border-left-color: #d63638;
+}
+
+.xram-notice.warning {
+    background: #fcf9e8;
+    border-left-color: #dba617;
+}
+
+/* ===========================
+   Responsive Design
+   =========================== */
+@media screen and (max-width: 782px) {
+    .xram-settings-wrap {
+        margin: 10px 0;
+    }
+
+    .xram-tab-content {
+        padding: 15px;
+    }
+
+    .xram-logs-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .xram-logs-actions {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .xram-logs-actions .button {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .xram-logs-table {
+        font-size: 13px;
+    }
+
+    .xram-logs-table thead {
+        display: none;
+    }
+
+    .xram-logs-table tbody,
+    .xram-logs-table tr,
+    .xram-logs-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .xram-logs-table tr {
+        border: 1px solid #dcdcde;
+        margin-bottom: 15px;
+        padding: 10px;
+    }
+
+    .xram-logs-table td {
+        border: none;
+        padding: 8px 0;
+        text-align: left;
+    }
+
+    .xram-logs-table td::before {
+        color: #1d2327;
+        content: attr(data-label);
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+    }
+}
+
+/* ===========================
+   WordPress Admin Color Schemes
+   =========================== */
+body.admin-color-light .xram-tab-button.active,
+body.admin-color-blue .xram-tab-button.active,
+body.admin-color-coffee .xram-tab-button.active,
+body.admin-color-ectoplasm .xram-tab-button.active,
+body.admin-color-midnight .xram-tab-button.active,
+body.admin-color-ocean .xram-tab-button.active,
+body.admin-color-sunrise .xram-tab-button.active {
+    color: #1d2327;
+}
+
+/* ===========================
+   Accessibility
+   =========================== */
+.xram-tab-button:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+.xram-settings-wrap input[type="checkbox"]:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+/* ===========================
+   Dark Mode Support (Future)
+   =========================== */
+@media (prefers-color-scheme: dark) {
+    /* Reserved for future dark mode implementation */
+}
